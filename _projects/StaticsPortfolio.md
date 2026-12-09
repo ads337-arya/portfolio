@@ -1,11 +1,10 @@
 ---
-layout: project
-title: Statics Portfolio
-description: Class project with Graphs
+layout: default
+title: Ithaca Community Bridge Design
 featured: false   # change to true to always show this project on your home page
 ---
 
-![Warren Bridge]({{ /workspaces/portfolio/assets/images/Warren truss bridge.jpg | relative_url }})
+![Warren Truss Bridge]({{ '/assets/Warren truss bridge.jpg' | relative_url }})
 
 ## The Problem: 
 
