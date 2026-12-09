@@ -2,9 +2,9 @@
 layout: default
 title: Ithaca Community Bridge Design
 featured: false   # change to true to always show this project on your home page
+description: Image Testing
+image: /assets/images/spaceship-design.jpg
 ---
-
-![Warren Truss Bridge]({{ '/assets/Warren truss bridge.jpg' | relative_url }})
 
 ## The Problem: 
 
