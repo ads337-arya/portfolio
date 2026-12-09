@@ -5,7 +5,9 @@ description: Class project with Graphs
 featured: false   # change to true to always show this project on your home page
 ---
 
-![Warren Truss Bridge]({{ '/assets/Warren%20truss%20bridge.jpg' | relative_url }})
+<img src="/portfolio/assets/Warren%20truss%20bridge.jpg"
+     alt="Warren Truss Bridge"
+     style="width: 100%; height: auto;">
 
 ## The Problem: 
 
