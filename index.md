@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+My name is Arya Samaratunga, I am a sophomore biomedical engineering student in Cornell Engineering. I am an R&D Analyst for Cornell DEBUT where I am currently working the electrical components of a medical device patch that monitors and alerts physicians about IV catheter leakages into patients tissues. I am also an undergraduate researcher in the van der Meulen Lab, which is a BME/MAE lab at Cornell where I am studying the effects of hormones changes on musculoskeletal health in aging women, particularly in menopause. I am excited to continue working on biomechanics through medical device development in the orthopaedic health field. 
